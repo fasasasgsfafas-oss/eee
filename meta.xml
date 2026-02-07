@@ -1,0 +1,4 @@
+<meta>
+    <info author="Codex" version="1.0.0" name="Realistic Dashboard" type="script" description="Painel realista animado para MTA:SA" />
+    <script src="client.lua" type="client" />
+</meta>
